@@ -1,0 +1,6 @@
+/outputs/
+/checks/
+*.user
+*.suo
+.vs/
+Thumbs.db
